@@ -1,0 +1,5 @@
+module lab01
+
+go 1.24.0
+
+require github.com/tetratelabs/wazero v1.8.2

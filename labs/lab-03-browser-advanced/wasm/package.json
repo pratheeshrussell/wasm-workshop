@@ -1,0 +1,16 @@
+{
+  "name": "lab-03-browser-advanced",
+  "version": "1.0.0",
+  "description": "Advanced Browser WebAssembly: Reference Types (externref), Function Tables (call_indirect), Web Workers, and Shared Wasm Memory with Atomics",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/index.js",
+    "asbuild:main": "asc assembly/index.ts --config asconfig.json --target main",
+    "asbuild:shared": "asc assembly/shared.ts --config asconfig.json --target shared",
+    "asbuild": "npm run asbuild:main && npm run asbuild:shared",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.28.20"
+  }
+}

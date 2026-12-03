@@ -1,0 +1,128 @@
+body {
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  padding: 30px 15px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.demo-card {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.demo-card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.wasm-result {
+  min-height: 44px;
+  background: #eef3fc;
+  color: #0b5ed7;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  word-break: break-word;
+  text-align: center;
+}
+
+/* Live UI Frame Monitor for Concept 3 (Web Workers) */
+.fps-track {
+  position: relative;
+  height: 28px;
+  background: #e9ecef;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #ced4da;
+}
+
+.fps-ball {
+  position: absolute;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #0d6efd;
+  transition: none;
+}
+
+.dom-target-box {
+  transition: all 0.25s ease;
+  border: 2px dashed #6c757d;
+  border-radius: 8px;
+  padding: 18px 14px;
+  text-align: center;
+}
+
+.dom-target-box.box-saved {
+  background-color: #e7f1ff !important;
+  border: 2px solid #0d6efd;
+  color: #084298;
+}
+
+.dom-target-box.box-updated {
+  background-color: #d1e7dd !important;
+  border: 2px solid #198754;
+  color: #0f5132;
+}
+
+.dom-target-box.box-race {
+  background-color: #f8d7da !important;
+  border: 2px solid #dc3545;
+  color: #842029;
+}
+
+.memory-slot {
+  font-family: monospace;
+  font-size: 0.85rem;
+  padding: 6px 4px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.btn code {
+  color: inherit;
+}
+
+.table-slot {
+  background: #f8f9fa;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  padding: 8px 4px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.table-slot:hover {
+  border-color: #86b7fe;
+  background: #f1f6ff;
+}
+
+.table-slot.active {
+  border-color: #0d6efd;
+  background: #e7f1ff;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.2);
+}
+
+.table-slot.table-slot-empty {
+  border-style: dashed;
+}
+
+.table-slot.table-slot-empty.active {
+  border-color: #dc3545;
+  background: #f8d7da;
+  box-shadow: 0 0 0 2px rgba(220, 53, 69, 0.2);
+}

@@ -1,0 +1,25 @@
+{
+  "targets": {
+    "main": {
+      "outFile": "build/main.wasm",
+      "textFile": "build/main.wat",
+      "sourceMap": true,
+      "optimizeLevel": 3,
+      "runtime": "stub",
+      "exportTable": true,
+      "enable": ["reference-types"]
+    },
+    "shared": {
+      "outFile": "build/shared.wasm",
+      "textFile": "build/shared.wat",
+      "sourceMap": true,
+      "optimizeLevel": 3,
+      "runtime": "stub",
+      "importMemory": true,
+      "sharedMemory": true,
+      "initialMemory": 2,
+      "maximumMemory": 10,
+      "enable": ["threads"]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wasm Basic</title>
+</head>
+
+<body>
+    <h1>Wasm Basic</h1>
+    <script type="module">
+        import { add, addAndLog } from "./index.js";
+        window.doAdd = (a, b) => {
+            return add(a, b);
+        }
+        window.doAddAndLog = (a, b) => {
+            return addAndLog(a, b);
+        }
+    </script>
+    <script>
+        function callWasmAdd() {
+            const result = window.doAdd(10, 25);
+            console.log(result);
+        }
+
+        function callWasmAddAndLog() {
+            const result = window.doAddAndLog(12, 14);
+        }
+    </script>
+
+    <button onclick="callWasmAdd()">Add 10 + 25</button>
+
+    <button onclick="callWasmAddAndLog()">Add and Log 12 + 14</button>
+</body>
+
+</html>

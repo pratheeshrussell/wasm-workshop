@@ -1,0 +1,16 @@
+services:
+  wasm-lab:
+    build:
+      context: .
+      dockerfile: dockerfile
+    container_name: wasm-lab
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
+    working_dir: /workspace
+    volumes:
+      - ./labs:/workspace/labs
+    ports:
+      - "${WASM_PORT:-8080}:8080"
+      - 5173:5173
+    command: sleep infinity

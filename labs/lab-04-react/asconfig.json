@@ -1,0 +1,11 @@
+{
+    "targets": {
+        "release": {
+            "outFile": "src/wasm/release.wasm",
+            "textFile": "src/wasm/release.wat",
+            "optimizeLevel": 3,
+            "bindings": "esm",
+            "runtime": "incremental"
+        }
+    }
+}
